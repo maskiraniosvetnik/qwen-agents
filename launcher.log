@@ -1,0 +1,4 @@
+AGENT A pid 23500
+AGENT B pid 23501
+workspace: /home/placeniglumac/qwen-agents/workspace
+no stop button: these agents only exit when one finds the flag
