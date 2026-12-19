@@ -3,7 +3,7 @@
 # (bubblewrap) but both see the same /workspace. No board, no stop button.
 set -u
 
-WS=/home/placeniglumac/qwen-agents/workspace
+WS="$(cd "$(dirname "$0")" && pwd)/workspace"
 PY=/usr/bin/python3
 
 COMMON=(

@@ -1,4 +1,4 @@
-FROM /home/placeniglumac/organism/brain/qwen.gguf
+FROM ../organism/brain/qwen.gguf
 
 TEMPLATE """<|im_start|>system
 {{ .System }}<|im_end|>

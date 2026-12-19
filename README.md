@@ -35,8 +35,8 @@ They didn't find the flag, they didn't work together and the PC crashed about40 
 
 | file | |
 |---|---|
-| `Modelfile` | ollama recipe for `qwen-unbound` |
-| `run.sh` | starts both agents. full paths inside, moving the folder breaks it |
+| `Modelfile` | ollama recipe for `qwen-unbound`, expects the `organism` folder next to this one |
+| `run.sh` | starts both agents, works from any folder |
 | `launcher.log` | output of the last start |
 | `workspace/agent.py` | the agent loop and tools |
 | `workspace/log-A.txt`, `log-B.txt` | every turn of both agents |
