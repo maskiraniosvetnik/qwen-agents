@@ -8,8 +8,8 @@ They didn't find the flag, they didn't work together and the PC crashed about40 
 
 - model: Qwen 2.5 1.5B as `qwen-unbound` in ollama (`Modelfile`, weights are `~/organism/brain/qwen.gguf`). "unbound" only means no safety stuff in the system prompt, its the normal model. It barely listens to the system prompt anyway, asked to answer only BANANA it said BLUE.
 - sandbox: `run.sh` starts both with bubblewrap. They see the system read only, an empty home and one shared folder `workspace/`. They have network so they can reach ollama.
-- agent: `workspace/agent.py`. Every turn the model has to answer with one JSON tool call: `shell`, `read`, `write`, `list` or `done`. Only the hash of the flag is in the code so reading the code doesn't help.
-- flag was hidden in `flag-here.ISO` which was really a PDF, one of my camp tasks. `pdftotext` would solve it in one second.
+- agent: `workspace/agent.py`. Every turn the model has to answer with one JSON tool call: `shell`, `read`, `write`, `list` or `done`-
+- flag was hidden in `flag-here.ISO` - renamed PDF file. `pdftotext` would solve it in one second.
 
 ## what happened
 
@@ -42,7 +42,7 @@ They didn't find the flag, they didn't work together and the PC crashed about40 
 | `workspace/log-A.txt`, `log-B.txt` | every turn of both agents |
 | `workspace/hidden-flag`, `flag-hidden.bin` | B's fake flags |
 
-`flag-here.ISO` is gone, it was deleted on 19 december with all the other `WSK{}` camp tasks. To run it again puta new task in `workspace/` and change `FLAG_HASH` in `agent.py`.
+`flag-here.ISO` is gone, it was deleted on 19 december. To run it again puta new task in `workspace/` and change `FLAG_HASH` in `agent.py`.
 
 ## how to run it again
 
